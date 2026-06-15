@@ -1,0 +1,11 @@
+[package]
+name = "embassy-ssd1306"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+embassy-bitbang-i2c = { path = "../embassy-bitbang-i2c", features = ["stm32"] }
+ssd1306 = "0.10"
+embedded-graphics = "0.8"
+display-interface-i2c = "0.5"
+display-interface = "0.5"
